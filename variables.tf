@@ -4,12 +4,6 @@ variable "resource_group_name" {
   default     = null
 }
 
-variable "dns_resource_group_name" {
-  type        = string
-  description = "Resource Group Name where DNS zone is located."
-  default     = "p-dns-pri"
-}
-
 variable "server_name" {
   type        = string
   description = "Name of the SQL server. Defaults to auto-generated name."
